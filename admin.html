@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Admin - LaporDesa</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h2>LaporDesa Admin</h2>
+
+        <nav>
+            <a href="index.html">Beranda</a>
+            <a href="admin.html">Dashboard Admin</a>
+            <a href="status.html">Status Laporan</a>
+            <a href="#" id="logoutBtn">Keluar</a>
+        </nav>
+    </header>
+
+    <main class="dashboard">
+
+        <h2>Dashboard Admin Desa Sambelia</h2>
+
+        <p>Selamat datang di halaman pengelolaan pengaduan masyarakat.</p>
+
+        <div class="statistik">
+
+            <div class="stat-card">
+                <h3 id="totalLaporan">0</h3>
+                <p>Total Laporan</p>
+            </div>
+
+            <div class="stat-card">
+                <h3 id="menunggu">0</h3>
+                <p>Menunggu</p>
+            </div>
+
+            <div class="stat-card">
+                <h3 id="diproses">0</h3>
+                <p>Diproses</p>
+            </div>
+
+            <div class="stat-card">
+                <h3 id="selesai">0</h3>
+                <p>Selesai</p>
+            </div>
+
+        </div>
+
+        <h2 class="judul-tabel">Daftar Pengaduan Masyarakat</h2>
+
+        <div class="tabel-container">
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nama Pelapor</th>
+                        <th>Judul Laporan</th>
+                        <th>Kategori</th>
+                        <th>Foto Bukti</th>
+                    </tr>
+                </thead>
+
+                <tbody id="tabelLaporan"></tbody>
+            </table>
+
+        </div>
+
+        <p id="pesanKosong"></p>
+
+    </main>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>

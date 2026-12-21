@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buat Laporan - LaporDesa</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h2>LaporDesa</h2>
+
+        <nav>
+            <a href="index.html">Beranda</a>
+            <a href="laporan.html">Buat Laporan</a>
+            <a href="status.html">Status Laporan</a>
+        </nav>
+    </header>
+
+    <div class="form-container">
+
+        <h2>Formulir Pengaduan</h2>
+        <p>Sampaikan keluhan atau pengaduan Anda</p>
+
+        <form id="laporanForm">
+
+            <label>Nama Pelapor</label>
+            <input type="text" id="namaPelapor" required>
+
+            <label>NIK</label>
+            <input type="text" id="nikPelapor"
+                   maxlength="16" required>
+
+            <label>Kategori Pengaduan</label>
+            <select id="kategori" required>
+                <option value="">-- Pilih Kategori --</option>
+                <option>Infrastruktur Jalan</option>
+                <option>Kebersihan Lingkungan</option>
+                <option>Bantuan Sosial</option>
+                <option>Pelayanan Masyarakat</option>
+                <option>Keamanan dan Ketertiban</option>
+                <option>Lainnya</option>
+            </select>
+
+            <label>Judul Laporan</label>
+            <input type="text" id="judul" 
+                   placeholder="Masukkan judul laporan" required>
+
+            <label>Isi Pengaduan</label>
+            <textarea id="isiLaporan"
+                      placeholder="Jelaskan pengaduan Anda"
+                      required></textarea>
+
+            <label>Alamat Kejadian</label>
+            <textarea id="alamatKejadian"
+                      placeholder="Masukkan lokasi kejadian"
+                      required></textarea>
+
+            <label>Upload Foto Bukti</label>
+            <input type="file" id="foto"
+                   accept="image/*">
+
+            <button type="submit">Kirim Pengaduan</button>
+
+        </form>
+
+    </div>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
