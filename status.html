@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="id">
 <head>
@@ -7,9 +6,10 @@
     <title>Status Laporan - LaporDesa</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
 
-    <header>
+<body class="status-page">
+
+    <header class="status-header">
         <h2>LaporDesa</h2>
 
         <nav>
@@ -19,22 +19,32 @@
         </nav>
     </header>
 
-    <section class="halaman-status">
+    <main class="status-container">
 
-        <h2>Status Pengaduan Masyarakat</h2>
+        <div class="status-heading">
+            <span>INFORMASI PENGADUAN</span>
 
-        <p>
-            Berikut adalah daftar laporan pengaduan
-            yang telah Anda kirim.
-        </p>
+            <h1>Status Laporan Masyarakat</h1>
 
-        <div id="daftarLaporan"></div>
+            <p>
+                Pantau perkembangan laporan pengaduan
+                yang telah Anda kirimkan.
+            </p>
+        </div>
 
-        <a href="laporan.html" class="btn">
-            Buat Laporan Baru
-        </a>
+        <div class="status-content">
 
-    </section>
+            <div id="daftarLaporan"></div>
+
+        </div>
+
+        <div class="status-action">
+            <a href="laporan.html" class="status-button">
+                + Buat Laporan Baru
+            </a>
+        </div>
+
+    </main>
 
     <script src="js/script.js"></script>
 
