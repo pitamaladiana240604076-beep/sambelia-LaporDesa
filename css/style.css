@@ -1234,3 +1234,134 @@ td select {
         font-size: 24px;
     }
 }
+
+/* HALAMAN STATUS LAPORAN */
+
+.status-page {
+    margin: 0;
+    background: #f0fdf4;
+    font-family: Arial, sans-serif;
+    color: #334155;
+    min-height: 100vh;
+}
+
+.status-header {
+    background: #14532d;
+    color: white;
+    padding: 20px 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.status-header h2 {
+    margin: 0;
+}
+
+.status-header nav {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.status-header nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.status-container {
+    width: 90%;
+    max-width: 950px;
+    margin: 45px auto;
+}
+
+.status-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.status-heading span {
+    color: #15803d;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.status-heading h1 {
+    color: #14532d;
+    font-size: 30px;
+    margin: 12px 0;
+}
+
+.status-heading p {
+    color: #64748b;
+    line-height: 1.7;
+}
+
+.status-content {
+    background: white;
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.06);
+    min-height: 120px;
+}
+
+/* Tampilan kartu laporan yang dibuat JavaScript */
+.status-content #daftarLaporan > div {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 18px;
+}
+
+.status-content #daftarLaporan img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.status-action {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.status-button {
+    display: inline-block;
+    padding: 14px 25px;
+    background: #15803d;
+    color: white;
+    text-decoration: none;
+    border-radius: 9px;
+    font-weight: bold;
+}
+
+.status-button:hover {
+    background: #14532d;
+}
+
+@media (max-width: 600px) {
+    .status-header {
+        padding: 18px 5%;
+    }
+
+    .status-header nav {
+        gap: 15px;
+    }
+
+    .status-container {
+        width: 94%;
+        margin: 25px auto;
+    }
+
+    .status-heading h1 {
+        font-size: 24px;
+    }
+
+    .status-content {
+        padding: 15px;
+    }
+}
