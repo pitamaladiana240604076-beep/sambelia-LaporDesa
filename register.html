@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="id">
 <head>
@@ -7,45 +6,67 @@
     <title>Registrasi - LaporDesa</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
 
-    <header>
-        <h2>LaporDesa</h2>
-        <nav>
-            <a href="index.html">Beranda</a>
-            <a href="login.html">Login</a>
-        </nav>
-    </header>
+<body class="auth-page">
 
-    <div class="form-container">
-        <h2>Registrasi Akun</h2>
-        <p>Silakan daftarkan akun Anda</p>
+    <div class="auth-container">
 
-        <form id="registerForm">
+        <div class="auth-info">
+            <h1>LaporDesa</h1>
 
-            <label>Nama Lengkap</label>
-            <input type="text" id="nama" placeholder="Masukkan nama lengkap" required>
+            <h2>Bergabung Bersama Kami!</h2>
 
-            <label>NIK</label>
-            <input type="text" id="nik" placeholder="Masukkan NIK" maxlength="16" required>
+            <p>
+                Daftarkan akun Anda untuk mulai menyampaikan
+                aspirasi dan pengaduan demi kemajuan
+                Desa Sambelia.
+            </p>
 
-            <label>Alamat</label>
-            <textarea id="alamat" placeholder="Masukkan alamat lengkap" required></textarea>
+            <a href="index.html">← Kembali ke Beranda</a>
+        </div>
 
-            <label>Email</label>
-            <input type="email" id="email" placeholder="Masukkan email" required>
+        <div class="auth-form">
 
-            <label>Password</label>
-            <input type="password" id="password" placeholder="Buat password" required>
+            <h2>Registrasi Akun</h2>
 
-            <button type="submit">Daftar Sekarang</button>
+            <p class="auth-subtitle">
+                Silakan lengkapi data untuk membuat akun.
+            </p>
 
-        </form>
+            <form id="registerForm">
 
-        <p class="link-form">
-            Sudah punya akun?
-            <a href="login.html">Login di sini</a>
-        </p>
+                <label for="nama">Nama Lengkap</label>
+                <input type="text" id="nama"
+                    placeholder="Masukkan nama lengkap" required>
+
+                <label for="nik">NIK</label>
+                <input type="text" id="nik"
+                    placeholder="Masukkan NIK"
+                    maxlength="16" required>
+
+                <label for="alamat">Alamat</label>
+                <textarea id="alamat"
+                    placeholder="Masukkan alamat lengkap"
+                    required></textarea>
+
+                <label for="email">Email</label>
+                <input type="email" id="email"
+                    placeholder="Masukkan email" required>
+
+                <label for="password">Password</label>
+                <input type="password" id="password"
+                    placeholder="Buat password" required>
+
+                <button type="submit">Daftar Sekarang</button>
+
+            </form>
+
+            <p class="auth-register">
+                Sudah punya akun?
+                <a href="login.html">Login di sini</a>
+            </p>
+
+        </div>
     </div>
 
     <script src="js/script.js"></script>
