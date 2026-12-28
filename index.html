@@ -1,72 +1,250 @@
-
 <!DOCTYPE html>
 <html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>LaporDesa - Desa Sambelia</title>
+
     <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
+<body class="home-page">
 
-    <header>
-        <h2>LaporDesa</h2>
+    <!-- NAVIGASI -->
+    <header class="home-header">
+        <div class="home-container home-navbar">
 
-        <nav>
-            <a href="index.html">Beranda</a>
-            <a href="laporan.html">Buat Laporan</a>
-            <a href="status.html">Status Laporan</a>
-            <a href="login.html">Login</a>
-        </nav>
+            <a href="index.html" class="home-brand">
+                <span class="home-brand-icon">🏡</span>
+                <span>
+                    <strong>LaporDesa</strong>
+                    <small>Desa Sambelia</small>
+                </span>
+            </a>
+
+            <nav class="home-nav">
+                <a href="index.html" class="active">Beranda</a>
+                <a href="#tentang">Tentang</a>
+                <a href="#layanan">Layanan</a>
+                <a href="status.html">Status Laporan</a>
+            </nav>
+
+            <a href="login.html" class="home-login">
+                Login
+            </a>
+
+        </div>
     </header>
 
-    <section class="hero">
-        <h1>Selamat Datang di LaporDesa</h1>
 
-        <p>
-            Layanan pengaduan masyarakat
-            Desa Sambelia secara mudah,
-            cepat, dan transparan.
-        </p>
+    <!-- HERO / BERANDA -->
+    <main>
 
-        <a href="laporan.html" class="btn">
-            Buat Pengaduan
-        </a>
-    </section>
+        <section class="home-hero">
+            <div class="home-container home-hero-content">
 
-    <section class="tentang">
-        <h2>Tentang LaporDesa</h2>
+                <div class="home-hero-text">
+                    <span class="home-label">
+                        PELAYANAN MASYARAKAT DIGITAL
+                    </span>
 
-        <p>
-            LaporDesa merupakan aplikasi berbasis
-            web yang bertujuan memudahkan masyarakat
-            Desa Sambelia dalam menyampaikan
-            pengaduan dan aspirasi kepada pemerintah desa.
-        </p>
-    </section>
+                    <h1>
+                        Suara Anda,<br>
+                        <span>Perubahan Desa Kita.</span>
+                    </h1>
 
-    <section class="fitur">
-        <h2>Layanan Kami</h2>
+                    <p>
+                        Sampaikan pengaduan dan aspirasi Anda
+                        dengan mudah melalui LaporDesa.
+                        Bersama kita wujudkan Desa Sambelia
+                        yang lebih baik.
+                    </p>
 
-        <div class="kartu">
-            <h3>Kirim Pengaduan</h3>
-            <p>Sampaikan keluhan atau masalah di lingkungan desa.</p>
+                    <div class="home-buttons">
+                        <a href="laporan.html" class="home-btn-primary">
+                            Buat Laporan <span>→</span>
+                        </a>
+
+                        <a href="status.html" class="home-btn-secondary">
+                            Lihat Status
+                        </a>
+                    </div>
+
+                    <div class="home-note">
+                        <span>✓</span>
+                        Mudah digunakan melalui HP dan laptop
+                    </div>
+                </div>
+
+                <div class="home-hero-visual">
+                    <div class="home-visual-circle">
+                        <div class="home-house">🏡</div>
+                        <div class="home-visual-caption">
+                            <strong>LaporDesa</strong>
+                            <small>Desa Sambelia</small>
+                        </div>
+                    </div>
+
+                    <div class="home-floating-card">
+                        <span>💬</span>
+                        <div>
+                            <strong>Aspirasi Anda</strong>
+                            <small>Untuk desa yang lebih baik</small>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- INFORMASI SINGKAT -->
+        <section class="home-info">
+            <div class="home-container home-info-grid">
+
+                <div class="home-info-item">
+                    <span>📱</span>
+                    <div>
+                        <strong>Akses Mudah</strong>
+                        <small>Dapat dibuka melalui HP</small>
+                    </div>
+                </div>
+
+                <div class="home-info-item">
+                    <span>📝</span>
+                    <div>
+                        <strong>Pengaduan Online</strong>
+                        <small>Sampaikan laporan kapan saja</small>
+                    </div>
+                </div>
+
+                <div class="home-info-item">
+                    <span>📊</span>
+                    <div>
+                        <strong>Pantau Laporan</strong>
+                        <small>Lihat perkembangan laporan</small>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- TENTANG -->
+        <section class="home-about" id="tentang">
+            <div class="home-container home-about-content">
+
+                <div>
+                    <span class="home-label">TENTANG KAMI</span>
+                    <h2>Apa itu LaporDesa?</h2>
+                </div>
+
+                <p>
+                    LaporDesa merupakan website layanan pengaduan
+                    masyarakat yang dirancang untuk membantu warga
+                    menyampaikan keluhan, saran, dan aspirasi
+                    kepada pemerintah Desa Sambelia secara lebih
+                    praktis dan terarah.
+                </p>
+
+            </div>
+        </section>
+
+
+        <!-- LAYANAN -->
+        <section class="home-services" id="layanan">
+            <div class="home-container">
+
+                <div class="home-section-heading">
+                    <span class="home-label">LAYANAN KAMI</span>
+                    <h2>Layanan Pengaduan Masyarakat</h2>
+                    <p>
+                        Pilih layanan dan sampaikan permasalahan
+                        yang terjadi di lingkungan Anda.
+                    </p>
+                </div>
+
+                <div class="home-service-grid">
+
+                    <div class="home-service-card">
+                        <div class="home-service-icon">🛣️</div>
+                        <h3>Infrastruktur Jalan</h3>
+                        <p>
+                            Pengaduan mengenai jalan rusak
+                            dan fasilitas umum.
+                        </p>
+                    </div>
+
+                    <div class="home-service-card">
+                        <div class="home-service-icon">🌳</div>
+                        <h3>Kebersihan Lingkungan</h3>
+                        <p>
+                            Laporan mengenai sampah
+                            dan kebersihan lingkungan.
+                        </p>
+                    </div>
+
+                    <div class="home-service-card">
+                        <div class="home-service-icon">🤝</div>
+                        <h3>Bantuan Sosial</h3>
+                        <p>
+                            Penyampaian aspirasi terkait
+                            pelayanan bantuan sosial.
+                        </p>
+                    </div>
+
+                    <div class="home-service-card">
+                        <div class="home-service-icon">🏛️</div>
+                        <h3>Pelayanan Masyarakat</h3>
+                        <p>
+                            Masukan mengenai pelayanan
+                            administrasi desa.
+                        </p>
+                    </div>
+
+                </div>
+
+                <div class="home-service-action">
+                    <a href="laporan.html" class="home-btn-primary">
+                        Mulai Buat Pengaduan →
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- AJAKAN -->
+        <section class="home-cta">
+            <div class="home-container">
+                <h2>Mari Bangun Desa Bersama</h2>
+                <p>
+                    Setiap laporan dan aspirasi merupakan langkah
+                    menuju Desa Sambelia yang lebih baik.
+                </p>
+                <a href="laporan.html" class="home-btn-light">
+                    Sampaikan Aspirasi Anda
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="home-footer">
+        <div class="home-container">
+            <h3>LaporDesa - Desa Sambelia</h3>
+            <p>
+                Website layanan pengaduan masyarakat Desa Sambelia.
+            </p>
+            <small>
+                © 2026 LaporDesa. Dibuat untuk pelayanan masyarakat.
+            </small>
         </div>
-
-        <div class="kartu">
-            <h3>Status Laporan</h3>
-            <p>Pantau perkembangan laporan yang telah dibuat.</p>
-        </div>
-
-        <div class="kartu">
-            <h3>Pelayanan Desa</h3>
-            <p>Mendukung pelayanan masyarakat yang lebih mudah.</p>
-        </div>
-    </section>
-
-    <footer>
-        <p>&copy; 2026 LaporDesa - Desa Sambelia</p>
     </footer>
+
+    <script src="js/script.js"></script>
 
 </body>
 </html>
