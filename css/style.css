@@ -1080,3 +1080,157 @@ td select {
         padding: 25px;
     }
 }
+
+/* HALAMAN PENGAJUAN LAPORAN */
+
+.report-page {
+    margin: 0;
+    background: #f0fdf4;
+    font-family: Arial, sans-serif;
+    color: #334155;
+}
+
+.report-header {
+    background: #14532d;
+    color: white;
+    padding: 20px 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.report-header h2 {
+    margin: 0;
+}
+
+.report-header nav {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.report-header nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.report-container {
+    width: 90%;
+    max-width: 750px;
+    margin: 45px auto;
+    padding: 35px;
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.07);
+    box-sizing: border-box;
+}
+
+.report-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.report-heading span {
+    color: #15803d;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.report-heading h1 {
+    color: #14532d;
+    margin: 12px 0;
+}
+
+.report-heading p {
+    color: #64748b;
+    line-height: 1.6;
+}
+
+.report-group {
+    margin-bottom: 20px;
+}
+
+.report-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #334155;
+}
+
+.report-group input,
+.report-group textarea,
+.report-group select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 9px;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    background: white;
+}
+
+.report-group textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+.report-group input:focus,
+.report-group textarea:focus,
+.report-group select:focus {
+    outline: none;
+    border-color: #15803d;
+}
+
+.report-group small {
+    display: block;
+    margin-top: 7px;
+    color: #64748b;
+}
+
+.report-button {
+    width: 100%;
+    padding: 15px;
+    background: #15803d;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.report-button:hover {
+    background: #14532d;
+}
+
+.report-note {
+    text-align: center;
+    color: #64748b;
+    font-size: 12px;
+    margin-top: 18px;
+}
+
+@media (max-width: 600px) {
+    .report-header {
+        padding: 18px 5%;
+    }
+
+    .report-header nav {
+        gap: 15px;
+    }
+
+    .report-container {
+        width: 94%;
+        margin: 25px auto;
+        padding: 22px;
+    }
+
+    .report-heading h1 {
+        font-size: 24px;
+    }
+}
