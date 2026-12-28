@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="id">
 <head>
@@ -7,9 +6,10 @@
     <title>Buat Laporan - LaporDesa</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
 
-    <header>
+<body class="report-page">
+
+    <header class="report-header">
         <h2>LaporDesa</h2>
 
         <nav>
@@ -19,54 +19,82 @@
         </nav>
     </header>
 
-    <div class="form-container">
+    <main class="report-container">
 
-        <h2>Formulir Pengaduan</h2>
-        <p>Sampaikan keluhan atau pengaduan Anda</p>
+        <div class="report-heading">
+            <span>PELAYANAN MASYARAKAT DIGITAL</span>
+            <h1>Formulir Pengaduan</h1>
+            <p>
+                Sampaikan keluhan atau aspirasi Anda
+                untuk membantu membangun Desa Sambelia.
+            </p>
+        </div>
 
         <form id="laporanForm">
 
-            <label>Nama Pelapor</label>
-            <input type="text" id="namaPelapor" required>
+            <div class="report-group">
+                <label for="namaPelapor">Nama Pelapor</label>
+                <input type="text" id="namaPelapor"
+                    placeholder="Masukkan nama pelapor" required>
+            </div>
 
-            <label>NIK</label>
-            <input type="text" id="nikPelapor"
-                   maxlength="16" required>
+            <div class="report-group">
+                <label for="nikPelapor">NIK</label>
+                <input type="text" id="nikPelapor"
+                    placeholder="Masukkan NIK"
+                    maxlength="16" required>
+            </div>
 
-            <label>Kategori Pengaduan</label>
-            <select id="kategori" required>
-                <option value="">-- Pilih Kategori --</option>
-                <option>Infrastruktur Jalan</option>
-                <option>Kebersihan Lingkungan</option>
-                <option>Bantuan Sosial</option>
-                <option>Pelayanan Masyarakat</option>
-                <option>Keamanan dan Ketertiban</option>
-                <option>Lainnya</option>
-            </select>
+            <div class="report-group">
+                <label for="kategori">Kategori Pengaduan</label>
+                <select id="kategori" required>
+                    <option value="">-- Pilih Kategori --</option>
+                    <option>Infrastruktur Jalan</option>
+                    <option>Kebersihan Lingkungan</option>
+                    <option>Bantuan Sosial</option>
+                    <option>Pelayanan Masyarakat</option>
+                    <option>Keamanan dan Ketertiban</option>
+                    <option>Lainnya</option>
+                </select>
+            </div>
 
-            <label>Judul Laporan</label>
-            <input type="text" id="judul" 
-                   placeholder="Masukkan judul laporan" required>
+            <div class="report-group">
+                <label for="judul">Judul Laporan</label>
+                <input type="text" id="judul"
+                    placeholder="Contoh: Kerusakan jalan desa" required>
+            </div>
 
-            <label>Isi Pengaduan</label>
-            <textarea id="isiLaporan"
-                      placeholder="Jelaskan pengaduan Anda"
-                      required></textarea>
+            <div class="report-group">
+                <label for="isiLaporan">Isi Pengaduan</label>
+                <textarea id="isiLaporan"
+                    placeholder="Jelaskan pengaduan Anda secara lengkap"
+                    required></textarea>
+            </div>
 
-            <label>Alamat Kejadian</label>
-            <textarea id="alamatKejadian"
-                      placeholder="Masukkan lokasi kejadian"
-                      required></textarea>
+            <div class="report-group">
+                <label for="alamatKejadian">Alamat Kejadian</label>
+                <textarea id="alamatKejadian"
+                    placeholder="Masukkan lokasi kejadian"
+                    required></textarea>
+            </div>
 
-            <label>Upload Foto Bukti</label>
-            <input type="file" id="foto"
-                   accept="image/*">
+            <div class="report-group">
+                <label for="foto">Upload Foto Bukti</label>
+                <input type="file" id="foto" accept="image/*">
+                <small>Format gambar yang didukung: JPG, PNG, dan lainnya.</small>
+            </div>
 
-            <button type="submit">Kirim Pengaduan</button>
+            <button type="submit" class="report-button">
+                Kirim Pengaduan
+            </button>
+
+            <p class="report-note">
+                Pastikan informasi laporan sudah benar sebelum dikirim.
+            </p>
 
         </form>
 
-    </div>
+    </main>
 
     <script src="js/script.js"></script>
 
