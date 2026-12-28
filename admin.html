@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="id">
 <head>
@@ -7,10 +6,14 @@
     <title>Dashboard Admin - LaporDesa</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
 
-    <header>
-        <h2>LaporDesa Admin</h2>
+<body class="admin-page">
+
+    <header class="admin-header">
+        <div>
+            <h2>LaporDesa</h2>
+            <small>Panel Administrator</small>
+        </div>
 
         <nav>
             <a href="index.html">Beranda</a>
@@ -20,56 +23,71 @@
         </nav>
     </header>
 
-    <main class="dashboard">
+    <main class="admin-container">
 
-        <h2>Dashboard Admin Desa Sambelia</h2>
+        <div class="admin-heading">
+            <span>PANEL PENGELOLAAN</span>
+            <h1>Dashboard Admin</h1>
+            <p>Selamat datang di halaman pengelolaan pengaduan masyarakat Desa Sambelia.</p>
+        </div>
 
-        <p>Selamat datang di halaman pengelolaan pengaduan masyarakat.</p>
+        <section class="admin-stats">
 
-        <div class="statistik">
-
-            <div class="stat-card">
+            <div class="admin-stat-card">
+                <div class="stat-icon">📋</div>
                 <h3 id="totalLaporan">0</h3>
                 <p>Total Laporan</p>
             </div>
 
-            <div class="stat-card">
+            <div class="admin-stat-card">
+                <div class="stat-icon">⏳</div>
                 <h3 id="menunggu">0</h3>
                 <p>Menunggu</p>
             </div>
 
-            <div class="stat-card">
+            <div class="admin-stat-card">
+                <div class="stat-icon">🔄</div>
                 <h3 id="diproses">0</h3>
                 <p>Diproses</p>
             </div>
 
-            <div class="stat-card">
+            <div class="admin-stat-card">
+                <div class="stat-icon">✅</div>
                 <h3 id="selesai">0</h3>
                 <p>Selesai</p>
             </div>
 
-        </div>
+        </section>
 
-        <h2 class="judul-tabel">Daftar Pengaduan Masyarakat</h2>
+        <section class="admin-table-section">
 
-        <div class="tabel-container">
+            <div class="admin-table-heading">
+                <div>
+                    <h2>Daftar Pengaduan Masyarakat</h2>
+                    <p>Kelola dan pantau laporan yang masuk.</p>
+                </div>
+            </div>
 
-            <table>
-                <thead>
-                    <tr>
-                        <th>Nama Pelapor</th>
-                        <th>Judul Laporan</th>
-                        <th>Kategori</th>
-                        <th>Foto Bukti</th>
-                    </tr>
-                </thead>
+            <div class="admin-table-wrapper">
 
-                <tbody id="tabelLaporan"></tbody>
-            </table>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Nama Pelapor</th>
+                            <th>Judul Laporan</th>
+                            <th>Kategori</th>
+                            <th>Foto Bukti</th>
+                        </tr>
+                    </thead>
 
-        </div>
+                    <tbody id="tabelLaporan"></tbody>
+                </table>
 
-        <p id="pesanKosong"></p>
+            </div>
+
+            <p id="pesanKosong"></p>
+
+        </section>
 
     </main>
 
