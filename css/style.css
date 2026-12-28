@@ -406,3 +406,535 @@ td select {
     }
 
 }
+
+/* =================================
+   DESAIN BARU BERANDA LAPORDESA
+================================= */
+
+.home-page {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #183b2a;
+    background: #ffffff;
+}
+
+.home-page * {
+    box-sizing: border-box;
+}
+
+.home-container {
+    width: 90%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+/* NAVIGASI */
+
+.home-header {
+    background: #ffffff;
+    border-bottom: 1px solid #e5eee8;
+    position: relative;
+    z-index: 10;
+}
+
+.home-navbar {
+    min-height: 78px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.home-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: #14532d;
+}
+
+.home-brand-icon {
+    font-size: 34px;
+}
+
+.home-brand strong {
+    display: block;
+    font-size: 21px;
+}
+
+.home-brand small {
+    display: block;
+    color: #718477;
+    font-size: 12px;
+    margin-top: 3px;
+}
+
+.home-nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.home-nav a {
+    text-decoration: none;
+    color: #496354;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.home-nav a:hover,
+.home-nav a.active {
+    color: #16a34a;
+}
+
+.home-login {
+    background: #15803d;
+    color: white;
+    padding: 11px 25px;
+    border-radius: 9px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* HERO */
+
+.home-hero {
+    background: linear-gradient(120deg, #f0fdf4, #dcfce7);
+    padding: 75px 0;
+    overflow: hidden;
+}
+
+.home-hero-content {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: center;
+    gap: 45px;
+}
+
+.home-label {
+    color: #15803d;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.home-hero-text h1 {
+    font-size: clamp(34px, 5vw, 55px);
+    line-height: 1.15;
+    margin: 20px 0;
+    color: #14532d;
+}
+
+.home-hero-text h1 span {
+    color: #16a34a;
+}
+
+.home-hero-text p {
+    color: #607568;
+    line-height: 1.8;
+    font-size: 16px;
+    max-width: 540px;
+}
+
+.home-buttons {
+    display: flex;
+    gap: 13px;
+    flex-wrap: wrap;
+    margin-top: 28px;
+}
+
+.home-btn-primary,
+.home-btn-secondary,
+.home-btn-light {
+    display: inline-block;
+    padding: 14px 22px;
+    border-radius: 9px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.home-btn-primary {
+    background: #15803d;
+    color: white;
+}
+
+.home-btn-primary:hover,
+.home-login:hover {
+    background: #166534;
+}
+
+.home-btn-secondary {
+    border: 1px solid #15803d;
+    color: #15803d;
+    background: white;
+}
+
+.home-btn-secondary:hover {
+    background: #f0fdf4;
+}
+
+.home-note {
+    margin-top: 24px;
+    color: #587261;
+    font-size: 13px;
+}
+
+.home-note span {
+    color: #16a34a;
+    font-weight: bold;
+    margin-right: 6px;
+}
+
+/* ILUSTRASI HERO */
+
+.home-hero-visual {
+    min-height: 330px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.home-visual-circle {
+    width: 290px;
+    height: 290px;
+    border-radius: 50%;
+    background: #bbf7d0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 15px solid rgba(255,255,255,0.65);
+    box-shadow: 0 20px 50px rgba(21,128,61,0.12);
+}
+
+.home-house {
+    font-size: 105px;
+}
+
+.home-visual-caption {
+    text-align: center;
+    color: #14532d;
+}
+
+.home-visual-caption strong,
+.home-visual-caption small {
+    display: block;
+}
+
+.home-visual-caption small {
+    margin-top: 5px;
+}
+
+.home-floating-card {
+    position: absolute;
+    right: 0;
+    bottom: 35px;
+    background: white;
+    padding: 16px;
+    border-radius: 13px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.09);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.home-floating-card > span {
+    font-size: 28px;
+}
+
+.home-floating-card strong,
+.home-floating-card small {
+    display: block;
+}
+
+.home-floating-card small {
+    color: #718477;
+    margin-top: 5px;
+    font-size: 11px;
+}
+
+/* INFORMASI */
+
+.home-info {
+    background: white;
+    padding: 25px 0;
+    border-bottom: 1px solid #edf2ee;
+}
+
+.home-info-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.home-info-item {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
+
+.home-info-item > span {
+    font-size: 30px;
+}
+
+.home-info-item strong,
+.home-info-item small {
+    display: block;
+}
+
+.home-info-item strong {
+    color: #14532d;
+    font-size: 14px;
+}
+
+.home-info-item small {
+    color: #829087;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+/* TENTANG */
+
+.home-about {
+    padding: 75px 0;
+}
+
+.home-about-content {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 45px;
+    align-items: center;
+}
+
+.home-about h2,
+.home-section-heading h2 {
+    color: #14532d;
+    font-size: 32px;
+    margin: 12px 0;
+}
+
+.home-about-content p {
+    color: #64766b;
+    line-height: 1.9;
+    font-size: 15px;
+}
+
+/* LAYANAN */
+
+.home-services {
+    padding: 70px 0;
+    background: #f7fcf8;
+}
+
+.home-section-heading {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 40px;
+}
+
+.home-section-heading p {
+    color: #718477;
+    line-height: 1.7;
+}
+
+.home-service-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.home-service-card {
+    background: white;
+    border: 1px solid #e5eee8;
+    padding: 25px 20px;
+    border-radius: 15px;
+    transition: 0.2s;
+}
+
+.home-service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(21,128,61,0.09);
+}
+
+.home-service-icon {
+    width: 55px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #dcfce7;
+    border-radius: 13px;
+    font-size: 27px;
+}
+
+.home-service-card h3 {
+    color: #14532d;
+    font-size: 16px;
+    margin-top: 20px;
+}
+
+.home-service-card p {
+    color: #718477;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.home-service-action {
+    text-align: center;
+    margin-top: 35px;
+}
+
+/* AJAKAN */
+
+.home-cta {
+    padding: 65px 20px;
+    text-align: center;
+    background: #166534;
+    color: white;
+}
+
+.home-cta h2 {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.home-cta p {
+    line-height: 1.7;
+    color: #dcfce7;
+    margin-bottom: 25px;
+}
+
+.home-btn-light {
+    background: white;
+    color: #166534;
+}
+
+.home-btn-light:hover {
+    background: #dcfce7;
+}
+
+/* FOOTER */
+
+.home-footer {
+    padding: 35px 0;
+    background: #103b25;
+    color: white;
+    text-align: center;
+}
+
+.home-footer h3 {
+    margin-bottom: 10px;
+}
+
+.home-footer p {
+    color: #c5ddcd;
+    font-size: 13px;
+}
+
+.home-footer small {
+    color: #a5c4af;
+    font-size: 12px;
+}
+
+/* RESPONSIVE HP DAN TABLET */
+
+@media (max-width: 850px) {
+    .home-hero-content {
+        grid-template-columns: 1fr;
+    }
+
+    .home-hero-visual {
+        min-height: 300px;
+    }
+
+    .home-service-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .home-about-content {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+}
+
+@media (max-width: 600px) {
+    .home-navbar {
+        flex-wrap: wrap;
+        padding: 15px 0;
+        gap: 13px;
+    }
+
+    .home-nav {
+        order: 3;
+        width: 100%;
+        overflow-x: auto;
+        gap: 20px;
+        padding: 8px 0;
+    }
+
+    .home-nav a {
+        white-space: nowrap;
+        font-size: 12px;
+    }
+
+    .home-login {
+        padding: 9px 17px;
+        font-size: 13px;
+    }
+
+    .home-hero {
+        padding: 50px 0;
+    }
+
+    .home-hero-text h1 {
+        font-size: 36px;
+    }
+
+    .home-hero-text p {
+        font-size: 14px;
+    }
+
+    .home-hero-visual {
+        min-height: 260px;
+    }
+
+    .home-visual-circle {
+        width: 230px;
+        height: 230px;
+    }
+
+    .home-house {
+        font-size: 75px;
+    }
+
+    .home-floating-card {
+        right: -5px;
+        bottom: 10px;
+        padding: 11px;
+    }
+
+    .home-info-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .home-about,
+    .home-services {
+        padding: 50px 0;
+    }
+
+    .home-about h2,
+    .home-section-heading h2 {
+        font-size: 26px;
+    }
+
+    .home-service-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .home-cta h2 {
+        font-size: 25px;
+    }
+}
